@@ -1,3 +1,5 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+
+# Modificacion realizada en la Practica 4 (despliegue automatico con Netlify)
